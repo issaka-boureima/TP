@@ -1,1 +1,1 @@
-# TP
+11. le __name__== et "__main__": empeche main() de se lancer a l'import donc on peut teste chaque fonction seule.
